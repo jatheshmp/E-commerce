@@ -1,0 +1,217 @@
+*{
+    margin: 0;
+    padding:0;
+}
+:root{
+    --navbar-heitgh:60px;
+}
+#logo img{
+    margin: 15px 20px;
+    height: 70px;
+}
+#navbar{
+    display: flex;
+    position: relative;
+    align-items: center;
+    top: 0px;
+}
+#navbar ul{
+    display: flex;
+}
+#navbar::before{
+    content: "";
+    background-color: black;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.7;
+}
+#navbar ul li{
+    list-style: none;
+    font-size: medium;
+}
+#navbar ul li a{
+    display: block;
+    color: white;
+    padding: 4px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    font-weight: 600;
+}
+#navbar ul li a:hover{
+    color: black;
+    background-color: rgb(231, 231, 31);
+}
+#home{display: flex;
+       flex-direction: column;
+    padding: 3px 200px;
+    height: 500px;
+    justify-content: center;
+    align-items: center;
+    }
+#home::before{
+    content:"";
+    background: url("../images/black-friday-sales-sign-neon-lightj.png") no-repeat center center/cover;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    height: 500px;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.9;
+}
+#home h1{
+    color: rgba(255, 255, 0, 0.945);
+    text-align: center;
+    font-size: 2.5rem;
+}
+#home p{
+    color: white;
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 10px;
+    line-height: 40px;
+
+}
+  .btn { margin: 0px 9px;
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    border: 2px solid grey;
+    border-radius:25px ;
+    font-family: 20px;
+    cursor: pointer;
+    text-align: center;
+
+}
+.btn:hover{
+    background-color: white;
+    color: black;
+}
+.center{
+    text-align: center;
+}
+#services
+{
+    margin: 30px;
+    display:flex ;
+   
+}
+#services .box{
+    border: 2px solid yellowgreen;
+    padding: 25px;
+    margin: 2px 4px;
+    border-radius:  10px; 
+    background-color: lightyellow;
+}
+#services .box img{
+    height: 150px;
+    display: block;
+    margin: auto;
+}
+#services .box {
+    transition: all 0.8s ease-in-out;
+    transition-duration: 3s;
+
+}
+#services .box:hover{
+    transform: scale(0.9);
+    background-color: white;
+}
+#products-section {
+position: relative;
+margin-bottom: 35px;
+}
+
+#products-section::before {
+content: "";
+position: absolute;
+background: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL2McccQe5j4FaLaLA1NzfMEA_wC-20jwPbQ&s");
+width: 100%;
+ height: 100%;
+z-index: -1;
+opacity: 0.9;
+}
+#products img {
+height: 150px;
+border-radius: 25px;
+padding: 15px;
+
+}
+#items {
+
+padding: 14px;
+
+}
+
+#products {
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+}
+
+#products-section h1 {
+
+color: white;
+
+align-items: center;
+
+font-size: 2.5rem;
+
+}
+#contact-box{
+    border: 2px solid white;
+    margin: auto;
+    padding: 50px;
+    width: 35%;
+    border-radius: 5px;
+     border-color: bisque;
+}
+.form-group input{
+    text-align: center;
+    justify-content: center;
+    display: block;
+    width: 300px;
+    padding: 5px;
+    border: 2px solid black;
+    margin: 10px auto;
+    font-size: medium;
+    border-radius: 5px;
+}
+input:hover{
+    color: white;
+    background-color: lightblue;
+}
+#contact-box h1{
+    text-align: center;
+     
+    color: rgb(252, 254, 255);
+
+    
+}
+#contact-box button{
+    display: block;
+    margin: 10px auto;
+     width: 300px;
+    padding: 5px;
+    border: 2px solid black;
+      font-size: medium;
+    border-radius: 5px;
+}
+#contact-box{
+    content: "";
+position: absolute;
+ background: url("../images/shutter-speed-BQ9usyzHx_w-unsplash.jpg") no-repeat center center/cover;
+width: 100%;
+ height: auto;
+z-index: -1;
+opacity: 0.9;
+background-size: 100%;
+}
